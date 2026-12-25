@@ -1,0 +1,9 @@
+node_modules
+dist
+.output
+.vinxi
+.tanstack
+pnpm-lock.yaml
+package-lock.json
+bun.lock
+public/assets/js/libs/
