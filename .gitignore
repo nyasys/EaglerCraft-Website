@@ -3,4 +3,6 @@ dist/
 .output/
 .vinxi/
 .tanstack/
+.generated/
+.vite/
 package-lock.json

@@ -2,8 +2,8 @@
   "include": [
     "../src/**/*.ts",
     "../src/**/*.tsx",
+    "../scripts/**/*.ts",
     "vite.config.ts",
-    "vitest.config.ts",
     "eslint.config.js"
   ],
   "compilerOptions": {
@@ -17,7 +17,7 @@
     "verbatimModuleSyntax": false,
     "noEmit": true,
 
-    "types": ["vite/client", "vitest/globals"],
+    "types": ["vite/client"],
     "paths": {
       "@/*": ["../src/*"]
     },

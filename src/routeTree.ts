@@ -6,7 +6,7 @@ import { Route as indexRouteImport } from "./routes/index";
 const indexRouteOptions = {
   id: "/",
   path: "/",
-  getParentRoute: function () {
+  getParentRoute() {
     return rootRouteImport;
   },
 } as unknown as Parameters<typeof indexRouteImport.update>[0];
@@ -52,7 +52,7 @@ declare module "@tanstack/react-router" {
 }
 
 const rootRouteChildren: RootRouteChildren = {
-  indexRoute: indexRoute,
+  indexRoute,
 };
 
 export const routeTree = rootRouteImport

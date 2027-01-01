@@ -1,0 +1,85 @@
+.account-form input[type="text"],
+.account-form input[type="password"],
+.account-form input[type="file"] {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.account-form label {
+  text-transform: uppercase;
+  font-size: 10px;
+  color: #aaa;
+}
+
+.account-form-error,
+.account-form .has-error label {
+  color: #ff3333;
+}
+
+.page-login .account-form input[type="text"],
+.page-login .account-form input[type="password"] {
+  border: 1px solid #777;
+  border-radius: 2px;
+  outline: none;
+  box-shadow: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.page-login .account-form input[type="text"]:focus,
+.page-login .account-form input[type="password"]:focus,
+.page-login .account-form input[type="text"]:focus-visible,
+.page-login .account-form input[type="password"]:focus-visible {
+  border: 1px solid #777;
+  outline: none;
+  box-shadow: none;
+}
+
+#remember-field {
+  display: flex;
+  align-items: center;
+  margin-top: 1.5em;
+}
+
+#remember-field label {
+  position: relative;
+  top: 1px;
+  margin: 0 0 0 4px;
+  text-transform: uppercase;
+  font-size: 10px;
+  color: #aaa;
+}
+
+#signin {
+  border: 1px solid #767676;
+  border-radius: 2px;
+  background: #efefef;
+  color: #111;
+  outline: none;
+  box-shadow: none;
+  appearance: none;
+}
+
+#signin:hover,
+#signin:active,
+#signin:focus,
+#signin:focus-visible {
+  border: 1px solid #767676;
+  background: #efefef;
+  color: #111;
+  outline: none;
+  box-shadow: none;
+}
+
+.page-shell-layout:before,
+.page-shell-layout:after {
+  content: "\0020";
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+
+.page-shell-layout:after {
+  clear: both;
+}

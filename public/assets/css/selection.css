@@ -1,0 +1,15 @@
+input::-moz-selection,
+textarea::-moz-selection,
+[contenteditable="true"]::-moz-selection {
+  background: #71b147;
+  color: #593d29;
+  text-shadow: none;
+}
+
+input::selection,
+textarea::selection,
+[contenteditable="true"]::selection {
+  background: #71b147;
+  color: #593d29;
+  text-shadow: none;
+}

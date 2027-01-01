@@ -1,0 +1,116 @@
+@media (max-width: 1000px) {
+  .site-header-inner,
+  .site-main {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .site-header-inner {
+    padding: 0 16px;
+  }
+
+  .site-menu {
+    width: auto;
+  }
+
+  .site-account {
+    width: 180px;
+  }
+
+  .site-main {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .homepage-introduction,
+  .document-section,
+  .document-sidebar,
+  .homepage-animal-panel {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .homepage-animal-panel,
+  .document-sidebar,
+  .community-card {
+    float: none;
+  }
+
+  .homepage-animal-panel {
+    min-height: 230px;
+  }
+
+  footer {
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    margin-top: 0;
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 680px) {
+  header {
+    height: auto;
+  }
+
+  .site-header-inner {
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .site-logo {
+    width: 200px;
+  }
+
+  .site-menu {
+    order: 3;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 0;
+  }
+
+  .site-account {
+    width: auto;
+    margin-left: auto;
+  }
+
+  .site-main {
+    padding-bottom: 24px;
+  }
+
+  .document-section,
+  .community-card,
+  .homepage-animal-panel {
+    margin-bottom: 2em;
+  }
+
+  .homepage-video {
+    max-width: 100%;
+  }
+
+  .homepage-animal-panel {
+    background-position: top center;
+  }
+
+  footer {
+    line-height: 1.6;
+  }
+}
+
+.page-howtoplay,
+.page-terms {
+  line-height: 1.7;
+}
+
+.page-howtoplay p,
+.page-terms p {
+  max-width: 64rem;
+  overflow-wrap: anywhere;
+}

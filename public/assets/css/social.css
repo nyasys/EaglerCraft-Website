@@ -1,0 +1,37 @@
+.community-card {
+  width: 300px;
+  float: left;
+  margin-left: 40px;
+  margin-bottom: 3em;
+}
+
+.community-card:first-of-type {
+  margin-left: 0;
+}
+
+.community-card-heading {
+  font-size: 18px;
+  color: #fff;
+  padding-left: 40px;
+  background-repeat: no-repeat;
+  padding-top: 3px;
+  height: 29px;
+  margin-bottom: 1em;
+}
+
+.community-card-heading a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.community-card-facebook .community-card-heading {
+  background-image: url(../images/facebook_icon.png);
+}
+
+.community-card-about .community-card-heading {
+  background-image: url(../images/minecon_icon.png);
+}
+
+.community-card-credits .community-card-heading {
+  background-image: url(../images/twitter_icon.png);
+}

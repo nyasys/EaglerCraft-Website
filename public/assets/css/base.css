@@ -1,0 +1,185 @@
+body {
+  font:
+    13px/1.4 "Helvetica Neue",
+    sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+input,
+textarea,
+[contenteditable="true"] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+select,
+input,
+textarea,
+button {
+  font: 99% sans-serif;
+}
+pre,
+code,
+kbd,
+samp {
+  font-family: monospace, sans-serif;
+}
+
+html {
+  overflow-y: scroll;
+}
+a:hover,
+a:active {
+  outline: none;
+}
+ul,
+ol {
+  margin-left: 2em;
+}
+ol {
+  list-style-type: decimal;
+}
+nav ul,
+nav li {
+  margin: 0;
+  list-style: none;
+  list-style-image: none;
+}
+small {
+  font-size: 85%;
+}
+strong,
+th {
+  font-weight: bold;
+}
+td {
+  vertical-align: top;
+}
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+}
+sup {
+  top: -0.5em;
+}
+sub {
+  bottom: -0.25em;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  padding: 15px;
+}
+textarea {
+  overflow: auto;
+}
+input[type="radio"] {
+  vertical-align: text-bottom;
+}
+input[type="checkbox"] {
+  vertical-align: bottom;
+}
+label,
+input[type="button"],
+input[type="submit"],
+input[type="image"],
+button {
+  cursor: pointer;
+}
+button,
+input,
+select,
+textarea {
+  margin: 0;
+}
+input:invalid,
+textarea:invalid {
+  border-radius: 1px;
+  -moz-box-shadow: 0px 0px 5px red;
+  -webkit-box-shadow: 0px 0px 5px red;
+  box-shadow: 0px 0px 5px red;
+}
+
+::-moz-selection {
+  background: transparent;
+  color: inherit;
+}
+::selection {
+  background: transparent;
+  color: inherit;
+}
+a:link {
+  -webkit-tap-highlight-color: #5f9f35;
+}
+
+button {
+  width: auto;
+  overflow: visible;
+}
+
+body,
+select,
+textarea {
+  color: #f0e8e8;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold;
+}
+a,
+a:active,
+a:visited {
+  color: #aaf;
+  text-decoration: none;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+select {
+  padding: 5px;
+  color: black;
+}
+
+option {
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 18px;
+  margin-top: 2em;
+}
+
+h3 {
+  font-size: 14px;
+  margin-top: 2em;
+}
+
+h4 {
+  font-size: 13px;
+  margin-top: 2em;
+}
+
+p,
+ul,
+ol {
+  margin-top: 1.5em;
+}
+
+section li {
+  margin: 0.67em 0;
+}

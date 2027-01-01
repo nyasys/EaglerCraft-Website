@@ -11,19 +11,22 @@ import {
 } from "@tanstack/react-router";
 import { siteDescription } from "@/lib/site-metadata";
 
-const pageClassName = "flex min-h-screen items-center justify-center bg-background px-4";
+const pageClassName =
+  "flex min-h-screen items-center justify-center bg-background px-4";
 const cardClassName = "max-w-md text-center";
 const primaryButtonClassName =
-  "inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90";
+  "inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground";
 const secondaryButtonClassName =
-  "inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent";
+  "inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground";
 
 function NotFoundComponent() {
   return (
     <div className={pageClassName}>
       <div className={cardClassName}>
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">
+          Page not found
+        </h2>
         <p className="mt-2 text-sm text-muted-foreground">
           The page you're looking for doesn't exist or has been moved.
         </p>
@@ -53,7 +56,8 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
           This page didn't load
         </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
+          Something went wrong on our end. You can try refreshing or head back
+          home.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button onClick={handleRetry} className={primaryButtonClassName}>
@@ -108,7 +112,9 @@ export const Route = createRootRouteWithContext<{
         { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary" },
       ],
-      links: [{ rel: "icon", href: "/assets/images/favicon.png", type: "image/png" }],
+      links: [
+        { rel: "icon", href: "/assets/images/favicon.png", type: "image/png" },
+      ],
     };
   },
   shellComponent: RootShell,

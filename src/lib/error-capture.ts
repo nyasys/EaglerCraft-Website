@@ -44,7 +44,9 @@ export function describeError(error: unknown): string {
 
   for (let depth = 0; depth < MAX_CAUSE_DEPTH && current != null; depth += 1) {
     if (!(current instanceof Error)) {
-      parts.push(typeof current === "string" ? current : stringifyValue(current));
+      parts.push(
+        typeof current === "string" ? current : stringifyValue(current),
+      );
       break;
     }
 

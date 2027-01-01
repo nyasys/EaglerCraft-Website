@@ -4,7 +4,11 @@ import { createErrorPageResponse } from "./lib/error-page";
 import { handleGameFileRequest } from "./game-files";
 
 type ServerEntry = {
-  fetch(request: Request, env: unknown, context: unknown): Promise<Response> | Response;
+  fetch(
+    request: Request,
+    env: unknown,
+    context: unknown,
+  ): Promise<Response> | Response;
 };
 
 type H3ErrorPayload = {
@@ -49,7 +53,9 @@ async function normalizeSsrResponse(response: Response): Promise<Response> {
     return response;
   }
 
-  console.error(consumeLastCapturedError() ?? new Error(`h3 swallowed SSR error: ${body}`));
+  console.error(
+    consumeLastCapturedError() ?? new Error(`h3 swallowed SSR error: ${body}`),
+  );
   return createErrorPageResponse();
 }
 

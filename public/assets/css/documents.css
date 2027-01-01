@@ -1,0 +1,10 @@
+.document-section {
+  width: 640px;
+  float: left;
+}
+
+.document-sidebar {
+  width: 300px;
+  float: left;
+  margin-left: 40px;
+}
