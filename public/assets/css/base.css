@@ -26,7 +26,15 @@ samp {
 }
 
 html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   overflow-y: scroll;
+  overflow-x: clip;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 a:hover,
 a:active {
