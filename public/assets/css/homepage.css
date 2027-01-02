@@ -12,6 +12,11 @@
   text-align: center;
 }
 
+.homepage-clear {
+  clear: both;
+  height: 0;
+}
+
 .homepage-play-button {
   display: inline-flex;
   width: 212px;
