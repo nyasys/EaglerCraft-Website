@@ -44,7 +44,7 @@ function renderGames(query = "") {
   }
 
   list.replaceChildren(fragment);
-  status.textContent = `${matchingGames.length} OF ${games.length} Clients`;
+  status.textContent = `${matchingGames.length}/${games.length}`;
   emptyMessage.hidden = matchingGames.length > 0;
 }
 
