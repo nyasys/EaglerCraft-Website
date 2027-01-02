@@ -191,7 +191,7 @@ function GamePickerDialog() {
         &times;
       </button>
       <label className="game-picker-search-label" htmlFor="game-picker-search">
-        Search For ANY Client!
+        All Clients Are Thoroughly Checked to Ensure Their Safe!
       </label>
       <input
         id="game-picker-search"
